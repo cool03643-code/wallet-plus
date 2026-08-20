@@ -1,0 +1,19 @@
+# Handle line endings for cross-platform (Windows + Linux CI)
+* text=auto
+
+# Python
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+
+# Shell / batch
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Keep database and binaries out (already in .gitignore)
+*.db binary
+*.sqlite binary
